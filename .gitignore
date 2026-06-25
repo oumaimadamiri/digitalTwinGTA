@@ -29,7 +29,3 @@ backend/data/*.csv
 backend/data/CCPP/*
 backend/data/*.zip
 *.log
-*.dio
-
-Claude.md
-.claude/settings.local.json
